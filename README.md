@@ -27,4 +27,4 @@ Based on the supplied *Shiloh Word Church — Mandate, Vision & Values* document
 Never commit Supabase service-role keys. Do not enable public administrator registration. Review RLS and test prayer request access before launch.
 
 ## Delivery scope
-This repository is the first-stage application foundation. The public pages and database/auth foundation are included. The admin visual editors for hero, pastor media, sermons/live stream, gallery, events and translations are not yet complete; their schema/storage foundations are included and they are the next development milestone. The sample hero uses a demo image until replaced with church-approved media.
+This repository is the first-stage application foundation. The public pages and database/auth foundation are included. The visual admin content manager includes forms for hero settings, pastor profiles and portraits, YouTube sermons/livestreams, events, gallery uploads, announcements and prayer inbox. Translation editing UI remains a follow-on milestone. The sample hero uses a demo image until replaced with church-approved media.
