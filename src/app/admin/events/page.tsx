@@ -1,0 +1,1 @@
+import Link from "next/link";export default function EventsAdmin(){return <main className="section"><div className="container"><Link href="/admin">← Dashboard</Link><h1 className="section-title">Events & announcements</h1><p className="muted">Event and announcement records are stored in Supabase. Visual content editor is a follow-on milestone.</p></div></main>}
