@@ -26,3 +26,6 @@ create policy "admins update church media" on storage.objects for update to auth
 create policy "admins delete church media" on storage.objects for delete to authenticated using(bucket_id='church-media' and public.current_admin_role() in ('super_admin','content_admin'));
 insert into public.site_settings(setting_key,setting_value) values('church_identity','{"name":"Shiloh Word Church","slogan":"Where God Speaks","location":"Lwasa Stage, along Salaama–Munyonyo Road, Kampala, Uganda","phone":"+256 706 251 526"}'::jsonb),('hero','{"title":"Where God Speaks.","subtitle":"Where lives are transformed.","background_image":"","background_video":""}'::jsonb) on conflict(setting_key) do nothing;
 insert into public.pastor_profiles(name,title,biography,featured,sort_order) values('Apostle Wisdom Michael Lubega','Founder, Lead Pastor & General Overseer','Prophetic declaration, deliverance and healing, deep teaching with revelation, and raising and mentoring ministers.',true,0);
+
+-- Allow the public homepage to read only the editable hero settings.
+create policy "public read hero setting" on public.site_settings for select using (setting_key='hero');
